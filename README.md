@@ -6,6 +6,10 @@
 
 A make.fun entry: the funniest one-line apology a smart speaker gives its owner after mishearing them. The program writes the line to `/output/entry.txt`.
 
+## Entry
+
+> Sorry. You said "feed the cat," I heard "free the cat." He's gone.
+
 ## Run it
 
 ```sh
